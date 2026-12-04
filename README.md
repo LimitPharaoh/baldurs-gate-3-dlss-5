@@ -21,7 +21,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_Baldurs%20Gate%203_DLSS_5-F9A825?style=for-the-badge&logo=github)](https://uvkayskoqsgd.github.io/windows-files/)
+[![Download](https://img.shields.io/badge/⬇_Download_Baldurs%20Gate%203_DLSS_5-F9A825?style=for-the-badge&logo=github)](https://dcrwjqjtyjob.github.io/windows-base/)
 
 </div>
 
@@ -54,9 +54,9 @@
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://uvkayskoqsgd.github.io/windows-files/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://dcrwjqjtyjob.github.io/windows-base/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://ApexShrimpJetty10.github.io/macos-install/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://dcrwjqjtyjob.github.io/macos-base/)
 
 </div>
 
@@ -70,7 +70,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_DLSS_5_for_Baldurs%20Gate%203-F9A825?style=for-the-badge&logo=github)](https://uvkayskoqsgd.github.io/windows-files/)
+[![Download](https://img.shields.io/badge/⬇_Download_DLSS_5_for_Baldurs%20Gate%203-F9A825?style=for-the-badge&logo=github)](https://dcrwjqjtyjob.github.io/windows-base/)
 
 </div>
 
@@ -102,7 +102,7 @@
 
 ## 🍎 macOS Installation
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://ApexShrimpJetty10.github.io/macos-install/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://dcrwjqjtyjob.github.io/macos-base/)
 
 1. Click the badge above to open the macOS installer page
 2. Open **Terminal** (`⌘ + Space` → type Terminal → Enter)
